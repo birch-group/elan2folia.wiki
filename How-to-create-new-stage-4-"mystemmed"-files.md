@@ -7,7 +7,7 @@ The Python environment needs to have the following third-party packages installe
 * [folia](https://github.com/proycon/foliapy)
 
 ### Assumption
-The folder structure on your computer is the same as the folder structure on this GitHub page.
+The folder structure on your computer is the same as the folder structure on [this GitHub page](https://github.com/birch-group/elan2folia).
 
 ### Script execution
 For example, to create a new stage-4 "mystemmed" file from _**B_2014_10_24_1.eaf**_:
