@@ -18,4 +18,4 @@ For example, to create a new stage-4 "mystemmed" file from _**I_2016_07_18_0.eaf
     ![python elan2folia B_2014_10_24_1](https://birch.flowlu.com/files/download/34a40f55-b86a-11e9-b3dc-fa163e7d9ee1)
 * look for the output file, _**I_2016_07_18_0.folia.xml**_ , in "**data**" subfolder after the script has been executed
 
-**Note:** _elan2folia.py_ depends on _tokenization.txt_ and _morphology.py_.
+**Note:** _elan2folia.py_ depends on _tokenization.py_ and _morphology.py_.
