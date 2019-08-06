@@ -1,7 +1,7 @@
 This task is performed by running a Python script.
 
 ### Prerequisite
-The Python environment needs to have [folia](https://github.com/proycon/foliapy) installed.* 
+The Python environment needs to have [folia](https://github.com/proycon/foliapy) installed.
 
 ### Assumption
 The folder structure on your computer is the same as the folder structure on [this GitHub page](https://github.com/birch-group/elan2folia).
@@ -10,7 +10,7 @@ The folder structure on your computer is the same as the folder structure on [th
 For example, to compare _**I_2016_07_18_0_annotator1.folia.xml**_ and _**I_2016_07_18_0_annotator2.folia.xml**_ in "**data**" subfolder of "**elan2folia**" folder:
 * run the following command line under "**elan2folia**" folder to create _**I_2016_07_18_0.csv**_ supposedly in "**data**" subfolder:
   ```shell
-  python morphological_comparison.py data/I_2016_07_18_0_annotator1.folia.xml data/I_2016_07_18_0_annotator1.folia.xml data/I_2016_07_18_0.csv
+  python morphological_comparison.py data/I_2016_07_18_0_annotator1.folia.xml data/I_2016_07_18_0_annotator2.folia.xml data/I_2016_07_18_0.csv
   ```
 * upload _**I_2016_07_18_0.csv**_ to **Google Drive** and open it with **Google Sheets**
 
