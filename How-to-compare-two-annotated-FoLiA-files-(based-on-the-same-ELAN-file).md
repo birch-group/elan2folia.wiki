@@ -1,7 +1,7 @@
 This task is performed by running a Python script.
 
 ### Prerequisite
-The Python environment needs to have [folia](https://github.com/proycon/foliapy) installed.
+The Python (version 3) environment needs to have [folia](https://github.com/proycon/foliapy) installed.
 
 ### Assumption
 The folder structure on your computer is the same as the folder structure on [this GitHub page](https://github.com/birch-group/elan2folia).
