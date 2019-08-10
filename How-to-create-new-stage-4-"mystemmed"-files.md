@@ -1,7 +1,7 @@
 This task is performed by running a Python script.
 
 ### Prerequisite
-The Python environment needs to have the following third-party packages installed:
+The Python (version 3) environment needs to have the following third-party packages installed:
 * [pymystem3](https://github.com/nlpub/pymystem3)
 * [pympi-ling](https://github.com/dopefishh/pympi)
 * [folia](https://github.com/proycon/foliapy)
