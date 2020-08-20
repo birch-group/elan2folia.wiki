@@ -4,7 +4,7 @@ This task is performed by running a Python script.
 The Python (version 3) environment needs to have the following third-party packages installed:
 * [pymystem3](https://github.com/nlpub/pymystem3)
 * [pympi-ling](https://github.com/dopefishh/pympi)
-* [folia](https://github.com/proycon/foliapy) (version 2.2.2)
+* [folia](https://github.com/proycon/foliapy) (version 2.2.2: pip install folia==2.2.2)
 
 ### Assumption
 The folder structure on your computer is the same as the folder structure on [this GitHub page](https://github.com/birch-group/elan2folia).
